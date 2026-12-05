@@ -60,5 +60,13 @@ const CARDS = [
     app: "https://matthewleepark.github.io/daymate/",
     description: "A simple shared family planner. Say it, type it or snap a photo of a school flyer, and Daymate turns it into events and reminders, checks the details with you, and shows who is taking care of what. Node + SQLite backend with family logins and permissions.",
     reflection: ""
+  },
+  {
+    number: 8,
+    title: "HUSS and Sell",
+    status: "wip",
+    link: "https://github.com/matthewleepark/huss-sell",
+    description: "A Roblox burger-wrapping tycoon. You wrap burgers in three \"HUSS!\" beats with your own avatar's arms, stack them on a warming tray, and sell when the live market peaks. Hire and merge chefs, rebirth for permanent Backers and Rebirth Powers, and team up with the whole server when the Mega Critic shows up. The city, wrapper, and props are modeled in Blender, the UI is designed in Figma, and it's built in Roblox Studio with Claude Code.",
+    reflection: ""
   }
 ];
