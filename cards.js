@@ -40,7 +40,7 @@ const CARDS = [
     title: "Echelon",
     status: "wip",
     link: "https://github.com/matthewleepark/ECHELON",
-    description: "The Moonshot: a status-signaling social app run as a research study, built with Tifanie Ngo. Members spend play credits (no real money) on dues every three days to keep a streak, climb from Commoner to Sovereign, and pay to unlock higher-tier profiles, while an AI concierge (Claude Haiku) is snobby or polite depending on their tier. Built with Next.js, Supabase with row-level security, and atomic credit transactions. v1 app built and tested; soft launch to real users on Nov 29.",
+    description: "The Moonshot, built with Tifanie Ngo: a status economy where play credits buy streaks, tiers from Commoner to Sovereign, and peeks at higher-ranked profiles. After professor feedback, we turned it from a study on real users into two parts. The Lab simulates thousands of rule-based players to measure whether the rules concentrate status and how fast streaks die. The Game is a single-player version that labels every pressure tactic as it happens, like countdowns and rank drops, with an AI Pattern Guide (Claude Haiku) explaining why each one works, so players learn to spot them in real apps. Since then we added a quiz for spotting the patterns, a design explorer that tests 24 rule setups for the trade-off between fairness and how much the club collects, bots that react to pressure tactics, and a test of how much each tactic is worth and whether that holds when our assumptions change (the \"almost there\" nudge held up every time). The Lab can also compare two runs side by side and export its data as CSV. Next.js, TypeScript, Vercel.",
     reflection: ""
   },
   {
