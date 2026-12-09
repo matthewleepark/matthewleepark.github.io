@@ -45,6 +45,16 @@ const CARDS = [
   },
   {
     number: 6,
+    title: "Steal a Treasure",
+    status: "done",
+    link: "https://github.com/matthewleepark/MuseumHeist",
+    app: "https://www.roblox.com/games/125836905314485",
+    appLabel: "Play on Roblox",
+    description: "A museum heist tycoon on Roblox. You sneak into the World Royal Museum, hack display cases while guards with flashlights and security cameras patrol, and carry treasures back to your own vault, where they earn money on pedestals. Treasures go from Common to Infinity, and stealing from the Crown Vault on the top floor brings in a helicopter of special forces. Other players can raid your vault, so you defend it with lockdown and a sentry turret. It also has hacking rigs to upgrade, rebirths, weekly exhibitions, timed events like Party Time and Blackouts, a collection index, daily rewards, quests, and a tutorial made for kids who can't read much yet. Built with Rojo and Claude Code connected to Roblox Studio, with 33 unit tests.",
+    reflection: "This was my biggest project, and the main thing I learned is that I have to actually play and measure the game instead of judging it from my notes. When I had Claude play it like a brand-new player and time everything, we found it took about 80 seconds to earn any money, so we skipped the intro and moved where new players spawn, and it dropped to about 45. Testing also caught bugs I never would have guessed, like the guards' flashlight cones not showing at all because of how Roblox loads parts, and visitors stuttering because they were moved on the server. I also learned that cutting features can make a game better. I removed traps and hot cases because they felt messy, and made events rarer so they feel special. I used an Obsidian vault as Claude's memory so it remembered the game's design between chats, and I always ran the git commands myself. Overall, it taught me that AI can build a lot fast, but it's on me to test, decide what stays, and keep the game fun."
+  },
+  {
+    number: 7,
     title: "Earthbreaker",
     status: "wip",
     link: "https://github.com/matthewleepark/earthbreaker",
@@ -53,7 +63,7 @@ const CARDS = [
     reflection: ""
   },
   {
-    number: 7,
+    number: 8,
     title: "Daymate",
     status: "wip",
     link: "https://github.com/matthewleepark/daymate",
@@ -62,7 +72,7 @@ const CARDS = [
     reflection: ""
   },
   {
-    number: 8,
+    number: 9,
     title: "HUSS and Sell",
     status: "wip",
     link: "https://github.com/matthewleepark/huss-sell",
