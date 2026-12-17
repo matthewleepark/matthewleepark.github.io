@@ -327,6 +327,8 @@ footer {
   font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.1;
 }
 .modal-desc { margin: 0 0 1.3rem; }
+.modal-video { display: block; width: 100%; margin: 0 0 1.3rem; border-radius: 12px; background: #000; aspect-ratio: 16 / 9; }
+.modal-video[hidden] { display: none; }
 .modal-reflection {
   margin: 0; padding: .8rem 1rem;
   border-left: 2px solid var(--red);

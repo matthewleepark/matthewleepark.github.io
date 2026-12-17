@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Manrope:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@900&text=%EB%A7%A4%ED%8A%9C%20%EB%B0%95&display=swap">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
   <link rel="stylesheet" href="intro.css?v=7">
   <script src="intro.js?v=7"></script>
   <link rel="stylesheet" href="world.css?v=7">
@@ -93,6 +93,9 @@
       <button type="button" class="modal-close" data-close aria-label="Close details">✕</button>
       <p id="modal-badge" class="eyebrow"></p>
       <h3 id="modal-title"></h3>
+      <video id="modal-video" class="modal-video" controls preload="metadata" playsinline hidden>
+        <track id="modal-video-captions" kind="captions" srclang="en" label="English" default>
+      </video>
       <p id="modal-desc" class="modal-desc"></p>
       <h4 class="label">Reflection</h4>
       <p id="modal-reflection" class="modal-reflection"></p>
@@ -105,7 +108,7 @@
     </div>
   </dialog>
 
-  <script src="cards.js?v=16"></script>
-  <script src="script.js?v=11"></script>
+  <script src="cards.js?v=17"></script>
+  <script src="script.js?v=12"></script>
 </body>
 </html>
