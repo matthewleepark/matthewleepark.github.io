@@ -103,12 +103,27 @@ const modalLinkText = document.getElementById("modal-link-text");
 const modalApp = document.getElementById("modal-app");
 const modalPending = document.getElementById("modal-pending");
 const modalReflection = document.getElementById("modal-reflection");
+const modalVideo = document.getElementById("modal-video");
+const modalCaptions = document.getElementById("modal-video-captions");
 
 function openModal(card) {
   document.getElementById("modal-badge").textContent =
     "Artifact " + card.number + " · " + STATUS_LABEL[card.status];
   document.getElementById("modal-title").textContent = card.title;
   document.getElementById("modal-desc").textContent = card.description;
+
+  // Cards with a demo video play it right in the details window.
+  modalVideo.hidden = !card.video;
+  if (card.video) {
+    if (modalVideo.getAttribute("src") !== card.video) modalVideo.src = card.video;
+    modalVideo.setAttribute("aria-label", card.title + " demo video");
+    if (card.captions) modalCaptions.src = card.captions;
+    else modalCaptions.removeAttribute("src");
+  } else {
+    modalVideo.pause();
+    modalVideo.removeAttribute("src");
+    modalVideo.load();
+  }
 
   if (card.reflection) {
     modalReflection.textContent = card.reflection;
@@ -139,6 +154,7 @@ function openModal(card) {
 
 function closeModal() {
   if (!modal.open) return;
+  modalVideo.pause();
   const finish = () => {
     modal.classList.remove("closing");
     if (typeof modal.close === "function") modal.close();
